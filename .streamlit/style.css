@@ -1,0 +1,39 @@
+.stApp {
+    background: radial-gradient(circle at top, #1a1f3a 0%, #0B0E17 60%);
+}
+
+h1 {
+    text-align: center;
+    background: linear-gradient(90deg, #7C5CFF, #00D4FF);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: 800;
+    padding-bottom: 10px;
+}
+
+[data-testid="stChatMessage"] {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 18px;
+    padding: 14px 18px;
+    margin-bottom: 12px;
+}
+
+[data-testid="stSidebar"] {
+    background: #10131F;
+    border-right: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.stButton > button {
+    border-radius: 12px;
+    border: 1px solid #7C5CFF;
+    width: 100%;
+}
+
+footer, #MainMenu {
+    visibility: hidden;
+}
+
+header[data-testid="stHeader"] {
+    background: transparent;
+}

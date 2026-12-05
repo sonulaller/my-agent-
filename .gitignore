@@ -1,0 +1,3 @@
+.env
+chats*.json
+.streamlit/secrets.toml
